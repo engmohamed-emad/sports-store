@@ -33,7 +33,7 @@ function Sidebar() {
             >
                 {collapsed ? <FaBars /> : <FaTimes />}
             </button>
-            <div className={collapsed ? "mt-16" : "mt-0"}>
+            <div className={collapsed ? "mt-16" : "mt-1"}>
                 <h2 className={`text-3xl font-bold text-gray-100 mb-8 select-none transition-all duration-300`}>
                     {collapsed ? '' : 'Sidebar'}
                 </h2>
